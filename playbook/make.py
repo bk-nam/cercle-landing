@@ -31,7 +31,7 @@ css = re.sub(r'#bar[^{]*\{[^}]*\}', '', css).replace(',#bar button:focus-visible
 assert '#bar' not in css
 
 TITLE = '월매출 10억을 만드는 경영 플레이북'
-DESC = '월매출 10억까지 가는 길은 순서와 방법이 정해져 있어요. 플레이북대로 하도록 돕는 피부과 경영 소프트웨어, 세르클.'
+DESC = "월매출 10억까지 가려면 '다르게' 해야 해요. 플레이북대로 하도록 돕는 피부과 경영 소프트웨어, 세르클."
 URL = 'https://bk-nam.github.io/cercle-landing/playbook/'
 ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23151515'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E"
 RESET = ':root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}'
